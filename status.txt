@@ -1,0 +1,8 @@
+# The outage message of Elite Maintenance 360. Everyone can read this file: no names, addresses or passwords.
+# First today's date, then one line in English and one in Spanish. Lines with # are notes.
+#
+# Example, without the #:
+# 2026-12-23
+# We expect to be back by 3 PM.
+# Esperamos volver a las 3 PM.
+
